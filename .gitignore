@@ -1,0 +1,32 @@
+# Large model files (keep locally, don't push to GitHub)
+*.pkl
+
+# Large data files (keep locally, don't push to GitHub)
+X_train.csv
+X_test.csv
+y_train.csv
+y_test.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+

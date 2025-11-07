@@ -1,0 +1,10 @@
+{
+    "best_model_name": "Naive Bayes",
+    "test_accuracy": 0.8323132925317013,
+    "cv_accuracy": 0.8323536565850536,
+    "best_normalization": "None",
+    "composite_score": 0.9284027105517909,
+    "hyperparameters": {
+        "alpha": 5.0
+    }
+}
